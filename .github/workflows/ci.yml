@@ -35,4 +35,3 @@ jobs:
             echo "::error::Le jeton de démonstration est absent."
             exit 1
           fi
-          
